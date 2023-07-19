@@ -1,0 +1,2 @@
+## What kinds of flows can I analyze?
+This application is designed currently to analyze autolaunched flows, record-triggered flows, and scheduled flows. Other flow types such as screen flows are not currently supported by the application.
